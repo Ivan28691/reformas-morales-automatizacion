@@ -109,7 +109,7 @@ def cargar_documentos_semana(carpeta_docs: Path) -> pd.DataFrame:
     if registros_pdf:
         tablas_extraidas.insert(0, pd.DataFrame(registros_pdf, columns=COLUMNAS_GASTOS))
 
-    if not tablas_extraidas:g
+    if not tablas_extraidas:
         return pd.DataFrame(columns=COLUMNAS_GASTOS)
 
     return pd.concat(tablas_extraidas, ignore_index=True)
